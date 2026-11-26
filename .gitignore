@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dSYM/
+.vscode/
+.idea/
+.DS_Store
