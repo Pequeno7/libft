@@ -1,23 +1,28 @@
 # Libft
 
-Projeto da 42 School: implementação de uma biblioteca própria em C com funções utilitárias que ajudam a compreender e reutilizar conceitos fundamentais da linguagem.
+Biblioteca pessoal em C desenvolvida no âmbito do currículo da 42 School.
 
-## Objetivos de aprendizagem
+## Objetivo
 
-- Trabalhar com strings, memória e listas ligadas.
-- Praticar alocação dinâmica de memória.
-- Compreender ponteiros e manipulação de blocos de memória.
-- Escrever código C organizado e respeitar a Norminette.
-- Criar testes para validar o comportamento das funções.
+Reimplementar funções comuns da biblioteca padrão de C e criar funções utilitárias adicionais, praticando strings, memória, ponteiros, alocação dinâmica e listas ligadas.
 
-## Compilação
+## Estrutura
 
-As instruções de compilação serão atualizadas de acordo com o Makefile e a estrutura efetivamente presentes no repositório.
+- `libft.h`: protótipos públicos.
+- `ft_*.c`: implementações das funções.
+- `Makefile`: compilação da biblioteca estática `libft.a`.
+- `tests/`: testes locais.
 
-## Testes
+## Compilar
 
-Recomenda-se testar cada função individualmente e verificar fugas de memória com ferramentas como Valgrind, quando aplicável.
+```bash
+make
+```
 
-## Estado
+Limpar os ficheiros objeto: `make clean`; remover todos os artefactos: `make fclean`; recompilar: `make re`.
 
-**Projeto académico em desenvolvimento.** A lista de funções implementadas e o estado de conformidade com a Norminette serão documentados após integração e revisão do código-fonte.
+## Estado atual
+
+Projeto iniciado do zero. A implementação será adicionada por etapas e validada com testes e Norminette. A lista de funções concluídas será atualizada à medida que forem implementadas.
+
+> Projeto académico em desenvolvimento; não representa uma biblioteca concluída nem uma implementação validada integralmente.
